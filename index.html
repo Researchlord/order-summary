@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  
+  <title>Frontend Mentor | Order summary card</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    body{
+      background-image: url(pattern-background-desktop.svg);
+      background-size: cover;
+      font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+    }
+    .container{
+      margin: 0;
+      padding: 0;
+      box-sizing: none;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .box{
+      width: 340px;
+      background: white;
+      display: flex;
+      justify-content:center;
+      align-items: center;
+      line-height: 2rem;
+      text-align: center;
+      flex-direction: column;
+      border-radius: 12px;
+      padding-bottom: 20px;
+    }
+    .upper-box img{
+      width: 100%;
+      height: auto;
+      display: block;
+      border-top-right-radius: 12px;
+      border-top-left-radius: 12px;
+    }
+    .box > span{
+      display: block;
+      margin:7px 0 20px;
+      max-width: 280px;
+      line-height: 1.4;
+    }
+    .music{
+      padding:0 15px;
+      width: 250px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      background-color: rgba(213, 219, 224, 0.904);
+      border-radius: 8px;
+      height:70px;
+    }
+    .music img{
+      width: 40px;
+      height: auto;
+    }
+    .music div{
+      margin-right:20px;
+      margin-left: -40px;
+    }
+    .music pre{
+      margin-top: -25px;
+    }
+    .music a{
+      color:hsl(245, 75%, 52%);
+    }
+    .box button{
+      background-color:hsl(245, 75%, 52%);
+      margin-top: 20px;
+      color: white;
+      width:280px;
+      padding:10px 0;
+      border: none;
+      outline: none;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    .box button:hover,
+    .box button:active{
+      box-shadow: inset 0 0 20px rgba(255, 255, 255, 0.6);
+    }
+    #link{
+      text-decoration: none;
+      margin-top: 10px;
+      color:hsl(245, 75%, 52%);
+    }
+    .attribution { 
+      font-size: 11px;
+       text-align: center;
+     }
+    .attribution a { 
+      color: hsl(228, 45%, 44%); 
+    }
+  </style>
+</head>
+<body>
+    <div class="container">
+      <div class="box">
+        <div class="upper-box">
+          <img src="illustration-hero.svg" alt="">
+        </div>
+        <h1>Order Summary</h1>
+        <span>You can now listen to millions of songs, audiobooks, and podcasts on any 
+  device anywhere you like!
+</span>
+<div class="music">
+  <img src="icon-music.svg" alt="">
+  <div>
+    <p> <b>Annual Plan</b></p>
+    <pre>$59.99/year</pre>
+  </div>
+  <a href="">Change</a>
+</div>
+<button>Proceed to Payment</button>
+<a href="" id="link"> Cancel Order</a>
+      </div>
+    </div>
+
+ 
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Dev Emma</a>.
+  </div>
+</body>
+</html>
